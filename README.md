@@ -1,5 +1,5 @@
 # William Kwawu — Portfolio
-Personal site and playground for side projects, built with a Go backend and SvelteKit frontend.
+willkwawu.github.io
 
 
 
