@@ -1,7 +1,7 @@
-# Edwin Metcalf — Portfolio
+# William Kwawu — Portfolio
 Personal site and playground for side projects, built with a Go backend and SvelteKit frontend.
 
-🔗 [edwinmetcalf.com](https://edwinmetcalf.com)
+
 
 ## Features
 - **Portfolio** - information about pass projects, tools and languages I am familiar with, past classes and more
